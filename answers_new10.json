@@ -1,0 +1,399 @@
+{
+  "rules": [
+    {
+      "match": [
+        "your skills",
+        "key skills",
+        "skills"
+      ],
+      "answer": "Data Analysis, Executive Reporting, Calendar Management, Meeting Coordination, Travel Arrangements, Ticket Booking, Correspondence Management, Document Control, Record Maintenance, Stakeholder Coordination, Follow-up Management, Confidential Documentation, MS Office (Outlook, Word, Excel, PowerPoint), Office Administration"
+    },
+    {
+      "match": [
+        "references: please enter",
+        "names and contact information",
+        "professional references",
+        "reference contact"
+      ],
+      "answer": "References available on request."
+    },
+    {
+      "match": [
+        "who referred you",
+        "referred you to this position",
+        "referral name",
+        "reference name"
+      ],
+      "answer": "No reference - applied online"
+    },
+    {
+      "match": [
+        "salary expectation for this position? (in usd",
+        "usd per month",
+        "salary in usd"
+      ],
+      "answer": "2500"
+    },
+    {
+      "match": [
+        "visa status and validity",
+        "current visa status"
+      ],
+      "answer": "Freelance visa"
+    },
+    {
+      "match": [
+        "currently based in uae",
+        "based in the uae",
+        "based in uae"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "last drawn salary",
+        "current/last drawn"
+      ],
+      "answer": "4500"
+    },
+    {
+      "match": [
+        "construction/property project",
+        "construction project exposure",
+        "property project exposure"
+      ],
+      "answer": "No, but I have working knowledge of construction-based FIDIC Red Book contracts and I am willing to learn."
+    },
+    {
+      "match": [
+        "years of executive assistant",
+        "personal assistant or project admin",
+        "project admin experience"
+      ],
+      "answer": "8 years"
+    },
+    {
+      "match": [
+        "email address",
+        "your email",
+        "e-mail"
+      ],
+      "answer": "kshah.pro@gmail.com"
+    },
+    {
+      "match": [
+        "proficient in english",
+        "english language, both oral"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "relevant experience of at least",
+        "2-3 years",
+        "2\u20133 years"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "multi-tasking",
+        "multitasking",
+        "time management capability"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "written and verbal communication"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "integrity and professionalism"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "ms office",
+        "microsoft office"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "b com",
+        "bcom",
+        "equivalent bachelor"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "experience in sap",
+        "sap an added"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "make presentations",
+        "draft email",
+        "draft letter"
+      ],
+      "answer": "True"
+    },
+    {
+      "match": [
+        "consent to the hiring team",
+        "contacting me via text"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "linkedin",
+        "linked-in",
+        "linked in"
+      ],
+      "answer": "https://www.linkedin.com/in/karan-shah-30584b450/"
+    },
+    {
+      "match": [
+        "date of birth",
+        "dob",
+        "birth date"
+      ],
+      "answer": "12/25/1996"
+    },
+    {
+      "match": [
+        "language do you speak",
+        "languages do you speak",
+        "speak fluently",
+        "fluent language"
+      ],
+      "answer": "English"
+    },
+    {
+      "match": [
+        "level of education",
+        "education completed",
+        "highest education",
+        "education level"
+      ],
+      "answer": "Bachelor in Computer Science"
+    },
+    {
+      "match": [
+        "postal code",
+        "postcode",
+        "zip code",
+        "postalcode"
+      ],
+      "answer": "00000"
+    },
+    {
+      "match": [
+        "state",
+        "emirate"
+      ],
+      "answer": "Dubai"
+    },
+    {
+      "match": [
+        "authorised to work",
+        "authorized to work",
+        "legally authorised",
+        "work in the uae",
+        "eligible to work"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "sponsorship",
+        "require visa",
+        "need visa"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "notice period",
+        "when can you start",
+        "available to join",
+        "joining date",
+        "start date"
+      ],
+      "answer": "Immediately"
+    },
+    {
+      "match": [
+        "expected salary",
+        "salary expectation",
+        "expected monthly"
+      ],
+      "answer": "8000"
+    },
+    {
+      "match": [
+        "current salary",
+        "present salary"
+      ],
+      "answer": "8000"
+    },
+    {
+      "match": [
+        "arabic"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "driving licence",
+        "driving license",
+        "uae licence",
+        "uae license"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "bachelor",
+        "degree",
+        "b-tech",
+        "btech"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "years of experience",
+        "how many years",
+        "total experience"
+      ],
+      "answer": "7"
+    },
+    {
+      "match": [
+        "uae experience",
+        "experience in uae",
+        "experience in the uae"
+      ],
+      "answer": "0"
+    },
+    {
+      "match": [
+        "commute",
+        "relocate",
+        "relocation",
+        "travel to client",
+        "travelling"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "shift",
+        "rotating",
+        "night shift",
+        "weekend"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "english"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "hindi"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "gender",
+        "male"
+      ],
+      "answer": "Male"
+    },
+    {
+      "match": [
+        "nationality"
+      ],
+      "answer": "Indian"
+    },
+    {
+      "match": [
+        "visa status",
+        "visa type"
+      ],
+      "answer": "Employment Visa"
+    },
+    {
+      "match": [
+        "current location",
+        "where are you located",
+        "city"
+      ],
+      "answer": "Dubai"
+    },
+    {
+      "match": [
+        "assessment",
+        "online test"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "non-compete",
+        "non compete",
+        "non-competition"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "government employee"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "penetration testing experience",
+        "hands-on penetration"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "internship"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "tryhackme",
+        "lab experience",
+        "practical experience"
+      ],
+      "answer": "Yes, practical lab experience in TryHackMe and PortSwigger labs with Burp Suite."
+    },
+    {
+      "match": [
+        "why",
+        "cover letter",
+        "tell us about yourself",
+        "summary"
+      ],
+      "answer": "Executive Assistant to an SVP at SAP Mumbai until October 2026, with about 7 years across data analysis and executive support: calendar and meeting management, travel and ticket booking, executive reporting, correspondence and confidential documentation. Based in Dubai, available to join immediately."
+    }
+  ]
+}

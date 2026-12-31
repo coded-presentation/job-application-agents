@@ -1,0 +1,130 @@
+{
+   "checksum": "2de9ae8fe1f76c6eb745e65c15a4c88e",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "children": [ {
+               "date_added": "13429631333477056",
+               "date_last_used": "0",
+               "guid": "b61ff48b-2eb2-4777-bd5c-56d3a1a0fff0",
+               "id": "15",
+               "meta_info": {
+                  "power_bookmark_meta": ""
+               },
+               "name": "Intel® Core™ i7-13700K Processor",
+               "type": "url",
+               "url": "https://www.intel.com/content/www/us/en/products/sku/230500/intel-core-i713700k-processor-30m-cache-up-to-5-40-ghz/downloads.html"
+            } ],
+            "date_added": "13429631346875346",
+            "date_last_used": "0",
+            "date_modified": "13429631346875346",
+            "guid": "b8b2ec7a-a98e-47f5-a145-2bca23fceaf7",
+            "id": "14",
+            "name": "intel_graphics_driver",
+            "type": "folder"
+         } ],
+         "date_added": "13442995098308641",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "5",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "children": [ {
+               "date_added": "13430157493094186",
+               "date_last_used": "0",
+               "guid": "0d2b4c0a-8899-46cd-8e00-79bea7923fe3",
+               "id": "9",
+               "meta_info": {
+                  "power_bookmark_meta": ""
+               },
+               "name": "Job Search | Indeed",
+               "type": "url",
+               "url": "https://ae.indeed.com/?from=gnav-acme--acme-webapp&vjk=044b630fa93b5dee"
+            } ],
+            "date_added": "13430157504474757",
+            "date_last_used": "0",
+            "date_modified": "13430157504474757",
+            "guid": "8087af04-3740-4fea-8c98-733c7afca901",
+            "id": "8",
+            "name": "Frontend",
+            "type": "folder"
+         }, {
+            "children": [ {
+               "date_added": "13430157983025274",
+               "date_last_used": "0",
+               "guid": "8baf4f64-b42c-4bf3-9b7b-e98265426c63",
+               "id": "11",
+               "meta_info": {
+                  "power_bookmark_meta": ""
+               },
+               "name": "About Our Company | Cobblestone Energy",
+               "type": "url",
+               "url": "https://cobblestoneenergy.com/about/"
+            } ],
+            "date_added": "13430158006984717",
+            "date_last_used": "0",
+            "date_modified": "13430158006984717",
+            "guid": "1bf589ed-6d60-4d5e-bbbe-92e340b26eca",
+            "id": "10",
+            "name": "Energy",
+            "type": "folder"
+         }, {
+            "date_added": "13441211947015350",
+            "date_last_used": "0",
+            "guid": "86210886-cf79-4b3d-ae13-fe68ab8ff9fb",
+            "id": "12",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "New Tab",
+            "type": "url",
+            "url": "chrome://newtab/"
+         }, {
+            "date_added": "13442380948737780",
+            "date_last_used": "0",
+            "guid": "4955e544-7adf-4c36-b2bd-9ef9d23e155f",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Chrome Web Store - Extensions",
+            "type": "url",
+            "url": "https://chromewebstore.google.com/category/extensions?utm_source=ext_sidebar&hl=en-US"
+         }, {
+            "date_added": "13442996261717630",
+            "date_last_used": "0",
+            "guid": "093ee3cd-d9ad-4232-bd4d-996d120ecfca",
+            "id": "16",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "gr",
+            "type": "url",
+            "url": "https://www.linkedin.com/notifications/"
+         } ],
+         "date_added": "13442995098308641",
+         "date_last_used": "0",
+         "date_modified": "13442996261717630",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "6",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13442995098308641",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "7",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "Cm8KTwiIgQISSSAAkgE2CjQKDmNocm9tZV9zeW5jX2JtEgU1MSFibRoSCb5emX7BYwYAEb5emX7BYwYAKdqamX7BYwYA6gELCNTbzdkGEIjiuR4SACoYWjd3LzFMSFJETVlJem03d21hZVAvUT09SAMS6wEIChLmAQocdExEdUdyYm43cjFTZHNkMXF0SlgyQzkrT0NrPRJmWjpBRHF0QVp5dCtVWUdwcmMwYTgvZTdwSi9oMVREYkFES2NRQStoakRsWVAzM0ZVUHdhTytrbmdqMU9RazZaUHZyRThWcmo3eGRpZ1drNjM1M2RGMGdHS2JZSHFoV1pZRjFndz09GAAgACgAMNGKqeeggpYDOMjl1pj8M0DI5daY/DNKHE8rRUJBRjZZNjUyOEE4WWdqbENzSDV2ZkNqMD1aHiIcVVhUd0lWWGw5czFycElRNnU1S05hZXNBaTNJPWUAAAAAEuwBCA0S5wEKHHZyV1plOThXV1VrMlBxdC85NFovTVNybWMvbz0SZlo6QURxdEFaeXQrVVlHcHJjMGE4L2U3cEovaDFURDBKZUxROTZ6SnhnNkRYZ1pPbys5Nmx5QU5mQTZoM1B2NVpVWDlJdkNzeFQ2TEV5Rnd6R0xYRnBBUWhNWnU0Z3JqTjE0SWc9PRgAIAAoADC+5sbB/uWYAziG+oPdqTRAhvqD3ak0ShxuMDlicXcyNzBhc3BaaWExNEg4TUg3Zk4zMG89Wh8iHdVYaHlrY1pOZ0x1by9WSG5qMzlrbFRJaEZaODQ9ZRLSlZQSwQEIBxK8AQocbmpnRHU4OGVDcnZYcDg2cEQ3ZkhHY3FGcDg4PRJmWjpBRHF0QVp5dG9zL1B3ZWhuM201T0xmcUowSUJCY0VLMkxDVHZ3SzZvVzQzT2x5ZUdhZnI0NHlOTFVRN0lvcFZIQi85Q2dFVlNjanh3ZnZVbUdXNkp2dm9ldzE4b2JidzFydz09GAAgACgAMKu+zIqO6ZgDOABAAEoceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPWUAAAAAEusBCA4S5gEKHHpxZ2YrK0x1R1VFSTk5U3c0b1VLWkdHamxBaz0SZlo6QURxdEFaeXQrVVlHcHJjMGE4L2U3cEovaDFURGpacjF0V3FicEpGUXBkc1kwNndrZHNScFpKb1ovTHdScHEvTWNwZmQ2MVhXcHovRUFxTkN3R3JiYjdNbXV1RThVTXZQY3c9PRgAIAAoADDE0oDs9vKVAzi7gcad+jNAu4HGnfozShxLQjN2bGtpRFR4TlpqZGtZYjEyem9YQ1Mwbzg9Wh4iHDlQZWgyNEdhcHVRcXIzYmk5YXdzd1R4bk0yZz1lAAAAABLsAQgQEucBChxhZDZqV3hJTTNvTmFUblRxZVdoVHNuMnQxL289EmZaOkFEcXRBWnl0K1VZR3ByYzBhOC9lN3BKL2gxVEREMWloNXBkZlBuTUkxN1BvU1oycnp3RjNpSUdDbFlLaHJJUkUzV0NnczRkR0lraVVqbHd1MTdZM2FNV25nQkJsUVhPTVdnPT0YACADKAMwpM3shPP3mAM41da3gqw0QJnut4KsNEoceUk5N1BGS2RDcldWM2M2aUhsNENiYlVJVmVnPVofIh3qZ3JxZjZjQWNlSEhtcWlxMXFNWVg5WmtKWHVVPWXKxOEyEqkBCAUSpAEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0STlo6QURxdEFad0xPa2dWbW1LczNJSUNzeFBsbmhJYVRpNWhUcWplSXk2bGdhVG9XdSsxdGxwbktmRzBEeE50YmsxUXRHSVVvMElGNFdTRRgAIAAoADCrvsyKjumYAzgAQABKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1lAAAAABLsAQgMEucBChxlZG5mcnRZTXBzR056ampiUG1RbWt5a2ZPcDQ9EmZaOkFEcXRBWnl0K1VZR3ByYzBhOC9lN3BKL2gxVEQ2OEhyVHNhYjljZEYxWTNEUFZ4WVRTY3BwRnNzNVlXZmt4K0hNUUZrdHZoSmpJcXRXYXRsNEVnN2gxMGQzWlhWcXBpai9nPT0YACAAKAAw0rKU7/vDmAM4keDNr6U0QJHgza+lNEocbjhqZ29YMFpSMzh3S3ZTQlJRbWZLNnhNYVVNPVofIh2qTWROQ01XNFh3UjJ2WnB0c1EvSEowWnI0WnN3PWU0dp+gEusBCA8S5gEKHE9LQUY5SUx5bGZRRnk0WUFuSVY5ZnlnUEJycz0SZlo6QURxdEFaeXQrVVlHcHJjMGE4L2U3cEovaDFURDlERGszTklpMDZ1TFZwY3JVcUNVZ1hZMzlaWUtRaFZ3U004czhCWmJaWmxMakVCSCthRmVrNTFmNWIzcmROeFZkUGdNQ3c9PRgAIAAoADDE0oDs9vKVAzjlmMWd+jNA5ZjFnfozShx6Z0pVK1RzSTVpUWw5dFA1Z05TVnhGdkZ2dTQ9Wh4iHDdtRHY3eTZ1NDR4Vy9IQmNweXNrWUE3WjBQbz1lxHbHoBLBAQgGErwBChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EmZaOkFEcXRBWndyOVpIemZDclREQllCT3d6TGhoRWtDaXFSM016RVdrQWl1YTMrSGpPcGpqU1VQM3ovMis3VTZlOFNUV0c1YmJvR0VJYXNXWFJmNjY1dzBEeVpTRk13TlVpRW9BPT0YACAAKAAwq77Mio7pmAM4AEAAShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9ZQAAAAAS6wEICBLmAQocYThXQitVWkRFM0ZYc2N1clgxR3ZhVlZuZ3lBPRJmWjpBRHF0QVp5dCtVWUdwcmMwYTgvZTdwSi9oMVREV3B0NHl6RE5BVDF5ZnF5ZkhmV3hlTGN5UEtWUWgrUnp5ME9qYVJnS0hrcGkvbUpxY3YyUytNNXNWS2NBb0dsWHErK3dHUT09GAAgACgAMKCH3veegpYDONuPuJj8M0Dbj7iY/DNKHG5ka0VyZURiN0J4OUdNS2VteWFyK0VOZTV1ND1aHiIcTTJjSUl1UFBzZXdpa2ZNa1IxbzhsTVM4UHd3PWUAAAAAEusBCAkS5gEKHDJTSkZQRlU4SnR1OVUyY2lxYzVrRVdZV2w3RT0SZlo6QURxdEFaeXQrVVlHcHJjMGE4L2U3cEovaDFURGZmQVVhSll0dTBpVGczb2xvb2gwQk1kbFQvQURac3V1WTdJeXpuTDJEcTdEZTU2VGRWY1AxRTBndFh2RVFpT0l5YVlGd0E9PRgAIAAoADCgh973noKWAzjmtreY/DNA5ra3mPwzShxCSzFoWGFiYXVRcE9wZ3pQVmY2U1U4ZStuQlE9Wh4iHFlUdWhndkdQTVRXYlRGY3hNWFhqbjg1TmRXaz1lpwGNohLrAQgLEuYBChx2MzlySHNtaHcwUEFaaHpmbk5XRFdrNnFQVUk9EmZaOkFEcXRBWnl0K1VZR3ByYzBhOC9lN3BKL2gxVERqd3FXL2xJR1Y0OFpxbDV2alZaelcxbEJUa3BWZGtTd1I3bTFaeEF4L3NvZHBObzIxd2NVUjRQZlFwWHZGcFhLUzNvbTJ3PT0YACAAKAAw0Yqp56CClgM4sarVmPwzQLGq1Zj8M0ocOTRacjR6NHJrdDVMRDFoVGFMZDZJaGVGYW84PVoeIhxLTFpaK0NydjkvVFlJd052OW5GanVacmVsSDA9ZSldLHUwATgA",
+   "version": 1
+}

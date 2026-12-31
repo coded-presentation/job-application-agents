@@ -1,0 +1,17 @@
+2026/12/29-12:30:56.661 37cc Recovering log #9
+2026/12/29-12:30:56.661 37cc Level-0 table #14: started
+2026/12/29-12:30:56.662 37cc Level-0 table #14: 230 bytes OK
+2026/12/29-12:30:56.668 37cc Delete type=2 #7
+2026/12/29-12:30:56.668 37cc Delete type=0 #9
+2026/12/29-12:30:56.668 37cc Delete type=3 #6
+2026/12/29-12:30:56.675 546c Level-0 table #17: started
+2026/12/29-12:30:56.677 546c Level-0 table #17: 587 bytes OK
+2026/12/29-12:30:56.678 546c Delete type=0 #15
+2026/12/29-12:30:56.678 37cc Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 5488 : 0
+2026/12/29-12:30:56.678 37cc Compacting 2@0 + 2@1 files
+2026/12/29-12:30:56.687 37cc Generated table #18@0: 2135 keys, 2114512 bytes
+2026/12/29-12:30:56.691 37cc Generated table #19@0: 711 keys, 455795 bytes
+2026/12/29-12:30:56.691 37cc Compacted 2@0 + 2@1 files => 2570307 bytes
+2026/12/29-12:30:56.692 37cc compacted to: files[ 0 2 1 0 0 0 0 ]
+2026/12/29-12:30:56.692 37cc Delete type=2 #17
+2026/12/29-12:30:56.692 37cc Manual compaction at level-0 from '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 5488 : 0 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

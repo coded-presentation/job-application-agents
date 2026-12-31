@@ -1,0 +1,247 @@
+{
+  "rules": [
+    {
+      "match": [
+        "linkedin",
+        "linked-in",
+        "linked in"
+      ],
+      "answer": "https://www.linkedin.com/in/karan-shah-30584b450/"
+    },
+    {
+      "match": [
+        "date of birth",
+        "dob",
+        "birth date"
+      ],
+      "answer": "12/25/1996"
+    },
+    {
+      "match": [
+        "language do you speak",
+        "languages do you speak",
+        "speak fluently",
+        "fluent language"
+      ],
+      "answer": "English"
+    },
+    {
+      "match": [
+        "level of education",
+        "education completed",
+        "highest education",
+        "education level"
+      ],
+      "answer": "Bachelor in Computer Science"
+    },
+    {
+      "match": [
+        "postal code",
+        "postcode",
+        "zip code",
+        "postalcode"
+      ],
+      "answer": "00000"
+    },
+    {
+      "match": [
+        "state",
+        "emirate"
+      ],
+      "answer": "Dubai"
+    },
+    {
+      "match": [
+        "authorised to work",
+        "authorized to work",
+        "legally authorised",
+        "work in the uae",
+        "eligible to work"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "sponsorship",
+        "require visa",
+        "need visa"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "notice period",
+        "when can you start",
+        "available to join",
+        "joining date",
+        "start date"
+      ],
+      "answer": "Immediately"
+    },
+    {
+      "match": [
+        "expected salary",
+        "salary expectation",
+        "expected monthly"
+      ],
+      "answer": "8000"
+    },
+    {
+      "match": [
+        "current salary",
+        "present salary"
+      ],
+      "answer": "8000"
+    },
+    {
+      "match": [
+        "arabic"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "driving licence",
+        "driving license",
+        "uae licence",
+        "uae license"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "bachelor",
+        "degree",
+        "b-tech",
+        "btech"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "years of experience",
+        "how many years",
+        "total experience"
+      ],
+      "answer": "7"
+    },
+    {
+      "match": [
+        "uae experience",
+        "experience in uae",
+        "experience in the uae"
+      ],
+      "answer": "0"
+    },
+    {
+      "match": [
+        "commute",
+        "relocate",
+        "relocation",
+        "travel to client",
+        "travelling"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "shift",
+        "rotating",
+        "night shift",
+        "weekend"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "english"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "hindi"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "gender",
+        "male"
+      ],
+      "answer": "Male"
+    },
+    {
+      "match": [
+        "nationality"
+      ],
+      "answer": "Indian"
+    },
+    {
+      "match": [
+        "visa status",
+        "visa type"
+      ],
+      "answer": "Employment Visa"
+    },
+    {
+      "match": [
+        "current location",
+        "where are you located",
+        "city"
+      ],
+      "answer": "Dubai"
+    },
+    {
+      "match": [
+        "assessment",
+        "online test"
+      ],
+      "answer": "Yes"
+    },
+    {
+      "match": [
+        "non-compete",
+        "non compete",
+        "non-competition"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "government employee"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "penetration testing experience",
+        "hands-on penetration"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "internship"
+      ],
+      "answer": "No"
+    },
+    {
+      "match": [
+        "tryhackme",
+        "lab experience",
+        "practical experience"
+      ],
+      "answer": "Yes, practical lab experience in TryHackMe and PortSwigger labs with Burp Suite."
+    },
+    {
+      "match": [
+        "why",
+        "cover letter",
+        "tell us about yourself",
+        "summary"
+      ],
+      "answer": "Executive Assistant to an SVP at SAP Mumbai until October 2026, with about 7 years across data analysis and executive support: calendar and meeting management, travel and ticket booking, executive reporting, correspondence and confidential documentation. Based in Dubai, available to join immediately."
+    }
+  ]
+}

@@ -20,6 +20,7 @@ import os
 import requests
 from playwright.sync_api import sync_playwright
 
+SHEET_URL = "https://script.google.com/macros/s/AKfycbxfuyPh3MjLc7u49jB4Sl5LCT_9OwTKtUNmOGoNyZAEb473o2tSHLu-kSINZsluxLL_/exec"
 BASE = Path(__file__).parent
 PROFILE = json.loads((BASE / "profile.json").read_text(encoding="utf-8"))
 LLAMA_URL = "http://localhost:8081/v1/chat/completions"
@@ -74,6 +75,23 @@ def log_application(url, title, company, category, status):
         platform = re.sub(r"https?://(www\.)?", "", url).split("/")[0]
         w.writerow([date.today().isoformat(), platform, title, company, category, status, url])
 
+def send_to_sheet(company, title, link, email="", phone="", location="Dubai", address=""):
+
+    try:
+
+        requests.post(SHEET_URL, json={"company":company,"title":title,"link":link,"email":email,"phone":phone,"location":location,"address":address}, timeout=20)
+
+    except Exception as e:
+
+        print("Sheet sync failed:", e)
+
+def find_contact(text):
+
+    emails = re.findall(r'[\w.+-]+@[\w-]+\.[\w.]+', text or "")
+
+    phones = re.findall(r'(?:\+971|0)?\s?5\d[\s-]?\d{3}[\s-]?\d{4}', text or "")
+
+    return (emails[0] if emails else ""), (phones[0] if phones else "")
 
 def try_fill(page, category):
     """Best-effort generic fill. Site-specific selectors get added per platform."""
@@ -125,6 +143,27 @@ def collect_urls(page, query, location, pages):
         time.sleep(3)
     return found
 
+def scrape_company_site(domain):
+
+    for path in ["", "/contact", "/contact-us", "/careers"]:
+
+        try:
+
+            html = requests.get("https://" + domain + path, timeout=15).text
+
+            email, phone = find_contact(html)
+
+            li = re.findall(r'linkedin\.com/(?:company|in)/[\w-]+', html)
+
+            if email or phone or li:
+
+                return email, phone, (li[0] if li else "")
+
+        except Exception:
+
+            pass
+
+    return "", "", ""
 
 def historical_answer(question):
     """Answer from answers.json - Karan's historical screening Q&A."""
@@ -321,13 +360,21 @@ def main():
                 print("  Apply button not found/clicked - click it manually in browser.")
             page.wait_for_timeout(3000)
             try_fill(page, verdict.get("category", "admin"))
+            email, phone = find_contact(text)
+            if not email and not phone:
 
+                domain = verdict.get("domain", "")
+
+            if domain:
+
+                email, phone, linkedin = scrape_company_site(domain)
             input("  Check the form, answer screening questions, then press Enter "
                   "AFTER you submit (or Ctrl+C to stop)...")
             with (BASE / "applied.txt").open("a", encoding="utf-8") as fh:
                 fh.write(url + "\n")
             log_application(url, title, verdict.get("company", ""),
                             verdict.get("category", ""), "applied")
+            send_to_sheet(verdict.get("company", ""), title, url, email, phone)
             print("  Logged.")
             time.sleep(3)  # human-like pacing; do not remove
         ctx.close()

@@ -1,0 +1,35 @@
+{
+  "name": "Karan Shah",
+  "email": "kshah.pro@gmail.com",
+  "phone": "+971501296759",
+  "location": "Dubai",
+  "nationality": "Indian",
+  "visa": "Employment visa",
+  "expected_salary_aed": 8000,
+  "current_salary_aed": 8000,
+  "notice_period": "Immediate",
+  "languages": [
+    "English",
+    "Hindi"
+  ],
+  "arabic": false,
+  "driving_licence": false,
+  "degree": "Bachelor's degree (B-Tech)",
+  "cvs": {
+    "admin": "cvs/CV_Karan_Shah_Executive_Assistant_Dec_2026.pdf",
+    "sales": "cvs/karan-shah-sales-ea-property-cv.pdf",
+    "soc": "cvs/Karan_Shah_CV_Cybersecurity_SOC_Tier1_December_2026.pdf"
+  },
+  "skip_keywords": [
+    "female only",
+    "female candidate",
+    "arabic mandatory",
+    "arabic speaker required",
+    "uae national only",
+    "emirati only",
+    "driving licence mandatory",
+    "valid uae driving licence required",
+    "commission only"
+  ],
+  "summary": "7 years data analysis and Executive Assistant to an SVP at SAP Mumbai until Oct 2026; calendar/meetings, travel booking, executive reporting, confidential documentation; preparing for CompTIA Security+ and CEH, TryHackMe/PortSwigger labs; based in Dubai, Indian, employment visa, available immediately, expected AED 8000."
+}

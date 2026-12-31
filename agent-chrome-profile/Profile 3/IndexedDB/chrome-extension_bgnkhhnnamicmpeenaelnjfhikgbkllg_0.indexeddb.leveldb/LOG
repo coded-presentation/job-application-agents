@@ -1,0 +1,19 @@
+2026/12/30-17:05:28.348 a674 Recovering log #16
+2026/12/30-17:05:28.348 a674 Level-0 table #21: started
+2026/12/30-17:05:28.350 a674 Level-0 table #21: 230 bytes OK
+2026/12/30-17:05:28.354 a674 Delete type=2 #11
+2026/12/30-17:05:28.354 a674 Delete type=2 #12
+2026/12/30-17:05:28.354 a674 Delete type=2 #14
+2026/12/30-17:05:28.354 a674 Delete type=0 #16
+2026/12/30-17:05:28.354 a674 Delete type=3 #13
+2026/12/30-17:05:28.361 31d4 Level-0 table #24: started
+2026/12/30-17:05:28.363 31d4 Level-0 table #24: 588 bytes OK
+2026/12/30-17:05:28.364 31d4 Delete type=0 #22
+2026/12/30-17:05:28.364 a674 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 5507 : 0
+2026/12/30-17:05:28.364 a674 Compacting 2@0 + 2@1 files
+2026/12/30-17:05:28.374 a674 Generated table #25@0: 2136 keys, 2114547 bytes
+2026/12/30-17:05:28.378 a674 Generated table #26@0: 711 keys, 455795 bytes
+2026/12/30-17:05:28.378 a674 Compacted 2@0 + 2@1 files => 2570342 bytes
+2026/12/30-17:05:28.378 a674 compacted to: files[ 0 2 1 0 0 0 0 ]
+2026/12/30-17:05:28.379 a674 Delete type=2 #24
+2026/12/30-17:05:28.379 a674 Manual compaction at level-0 from '\x00\x00\x00\x002\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 5507 : 0 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)
